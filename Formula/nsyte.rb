@@ -20,7 +20,7 @@ class Nsyte < Formula
       url "https://github.com/sandwichfarm/nsyte/releases/download/v#{version}/nsyte-linux-#{version}"
       sha256 "843dffc50d6e8834b9814fe8c9422736d21ec3a609629fb032f1b250a465a653"
     end
-    # on_arm: Linux aarch64 binary not yet built — pending release.yml aarch64 build step
+    # on_arm: Linux aarch64 binary not yet built - pending release.yml aarch64 build step
   end
 
   def install
