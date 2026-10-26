@@ -2,23 +2,23 @@ class Nsyte < Formula
   desc "Publish your site to nostr and blossom servers"
   homepage "https://github.com/sandwichfarm/nsyte"
   license "MIT"
-  version "0.28.1"
+  version "0.29.0"
 
   on_macos do
     on_arm do
       url "https://github.com/sandwichfarm/nsyte/releases/download/v#{version}/nsyte-macos-arm64-#{version}"
-      sha256 "807b7e99d85810a2715f941e6dcd240a4548d02d28522b768d5163ccd21dc734"
+      sha256 "b2fa1115513d8801577c7f72754b83105fa26b17c0e19e06c8c83532e21f1450"
     end
     on_intel do
       url "https://github.com/sandwichfarm/nsyte/releases/download/v#{version}/nsyte-macos-x64-#{version}"
-      sha256 "5980219403b775c145ae5423a3c1c372bddb365813381ebaea7e65d10f2078eb"
+      sha256 "441cf860c5b0b67178cdb3e2d8f4dab5000bd39a0e44cf71ce2cffba8fdef107"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/sandwichfarm/nsyte/releases/download/v#{version}/nsyte-linux-#{version}"
-      sha256 "5a06ff4f592a5eccae3008da28cdac272bb7a6dd044e00482e11c47c1dc9d30d"
+      sha256 "269a497b63ef4b6d0afd7fe301dfc6135cd563229013d0c118adaca354a5228e"
     end
     # on_arm: Linux aarch64 binary not yet built - pending release.yml aarch64 build step
   end
